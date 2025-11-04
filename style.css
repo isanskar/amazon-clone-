@@ -1,0 +1,287 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* header{
+    height: 60px;
+    width: 100vw;
+} */
+
+.navbar{
+    height: 60px;
+    /* width: 100vw; */
+    color: white;
+    background-color: #0f1111;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.nav-logo{
+    height: 50px;
+}
+
+.logo{
+    height: 50px;
+}
+
+.border{
+    border: 1px solid transparent;
+}
+
+.border:hover{
+    border: 1px solid white;
+}
+
+/* Address */
+
+.nav-location{
+    display: flex;
+}
+
+
+.box1{
+    font-size: 0.85rem;
+    color: #cccccc;
+    margin-left: 20px;
+}
+
+.box2{
+    font-size: 0.9rem;
+    font-weight:700;
+}
+
+.add-logo{
+    height: 18px;
+}
+
+/* nav search */
+
+.nav-search{
+    display: flex;
+    height: 40px;
+    width: 600px;
+    border: 2px solid transparent;
+    border-radius: 7px;
+
+}
+
+#nav-dropdown{
+    background-color: #e6e6e6;
+    width: 65px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    color: #6e6d6d;
+    padding: 5px;
+}
+
+.search-logo{
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f8bd19;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+
+}
+
+.search-logo i{
+    font-size: 1.5rem;
+}
+
+.search-box{
+    width: 100%;
+    font-size: 1rem;
+    border: none;
+}
+
+.nav-search:hover{
+    border: 2px solid orange;
+}
+
+/* box4 */
+
+.box3{
+    font-size: 12px;
+}
+
+/* cart */
+
+.cart-box{
+    display: flex;
+    align-items: end;
+}
+
+.cart-logo{
+    font-size: 30px;
+}
+
+/* panel */
+
+.panel{
+    height: 40px;
+    background-color: #222f3d;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.panel-all{
+    display: flex;
+}
+
+.panel-deals{
+    display: flex;
+    width: 70%;
+}
+
+.panel-deals p{
+    font-size: 0.85rem;
+    margin-left: 15px;
+}
+
+
+/* hero-section */
+
+.hero-section{
+    background-image: url(hero_image.jpg);
+    height: 400px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end
+}
+
+.hero-msg{
+    background-color: white;
+    color: black;
+    height: 40px;
+    width: 80%;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-msg p a{
+    color: #2162a1;
+    text-decoration: none;
+}
+
+/* products */
+
+.products{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #e2e7e6;
+    flex-wrap: wrap;
+}
+
+.card{
+    height: 420px;
+    width: 22%;
+    margin-top: 20px;
+    background-color: white;
+    padding: 25px 20px;
+}
+
+.img{
+    height: 300px;
+    width: 100%;
+    background-size: cover;
+    margin: 10px 0px 20px;
+}
+
+.card p{
+    color: #2162a1;
+    font-size: 0.85rem;
+}
+
+
+/* footer */
+
+footer{
+    margin-top: 15px;
+}
+
+.footer-panel1{
+    height: 50px;
+    background-color: #37475a;
+    color: white;
+    font-size: 0.80rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+.footer-panel2{
+    height: 350px;
+    background-color: #222f3d;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 20px;
+}
+
+.footer-list p{
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+
+.footer-list ul a{
+    display: block;
+    color: #dddddd;
+    text-decoration: none;
+    margin-top: 15px;
+    font-size: 0.8rem;
+}
+
+.footer-panel3{
+    height: 70px;
+    background-color: #222f3d;
+    border-top: 0.5px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-logo1{
+    height: 50px;
+    /* width: 100px; */
+}
+
+.footer-panel4{
+    height: 80px;
+    background-color: #0f1111;
+}
+
+.pages a{
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.pages{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 25px;
+    font-size: 0.80rem;
+    padding-bottom: 5px;
+}
+
+.copyright{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.80rem;
+}
